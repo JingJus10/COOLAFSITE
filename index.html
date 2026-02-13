@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gabriel Joshua T. Marvida - Professional Fitness Coach & Lifestyle Consultant. Transform your body and life with personalized training programs.">
+    <meta name="keywords" content="fitness coach, personal trainer, lifestyle consultant, workout programs, diet plans">
+    <meta name="author" content="Gabriel Joshua T. Marvida">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Gabriel Joshua T. Marvida - Fitness Coach & Lifestyle Consultant">
+    <meta property="og:description" content="Transform your body and life with personalized fitness coaching">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://coachjus.com">
+    
+    <title>Gabriel Joshua T. Marvida - Fitness Coach & Lifestyle Consultant</title>
+    
+    <!-- Preconnect for faster font loading -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Gloria+Hallelujah&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="stylesjus.css">
+</head>
+<body>
+    <!-- Skip to content link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p>Loading...</p>
+    </div>
+    
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progress-bar"></div>
+    
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner" role="alert" aria-live="polite">
+        <div class="cookie-content">
+            <p>We use cookies to enhance your experience. By continuing to visit this site you agree to our use of cookies.</p>
+            <button id="accept-cookies" class="btn btn-primary" aria-label="Accept cookies">Accept</button>
+            <button id="decline-cookies" class="btn btn-secondary" aria-label="Decline cookies">Decline</button>
+        </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <a href="#home" class="logo" aria-label="Coach Jus Home">Coach Jus</a>
+            
+            <ul class="nav-menu" role="menubar">
+
+                <li class="nav-item" role="none">
+                    <a href="#home" class="nav-link" data-section="home" role="menuitem">Home</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#about" class="nav-link" data-section="about" role="menuitem">About Me</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#transformations" class="nav-link" data-section="transformations" role="menuitem">Transformations</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#testimonials" class="nav-link" data-section="testimonials" role="menuitem">Testimonials</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#blog" class="nav-link" data-section="blog" role="menuitem">Blog</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#portfolio" class="nav-link" data-section="portfolio" role="menuitem">Portfolio</a>
+                </li>
+                <li class="nav-item" role="none">
+                    <a href="#contact" class="nav-link" data-section="contact" role="menuitem">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" role="button" tabindex="0">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section" aria-label="Home">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Gabriel Joshua T. Marvida</h1>
+                    <p class="tagline">Fitness Coach & Lifestyle Consultant</p>
+                    <p class="hero-subtitle">Transforming bodies, changing lives</p>
+                    <a href="#about" class="btn btn-primary" id="learn-more-btn">Learn More About Me</a>
+                </div>
+                <div class="scroll-indicator" aria-hidden="true">
+                    <span>Scroll Down</span>
+                    <div class="scroll-arrow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section" aria-label="About Me">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Hello! I'm <strong>Gabriel Joshua T. Marvida</strong>, a dedicated fitness coach and lifestyle consultant.</p>
+                        
+                        <h3>My Background</h3>
+                        <p>I am currently 20 years young, and I've been transforming my clients' bodies to the best that I can. I have been lifting for 3 years now and I am sharing my knowledge about diet, workout, and good lifestyle in general.</p>
+                        
+                        <h3>My Mission</h3>
+                        <p>My goal is to help people achieve their fitness goals and live a healthier, more fulfilling life. Whether you're looking to lose weight, build muscle, or just improve your overall wellness, I'm here to guide you every step of the way.</p>
+                        
+                        <h3>What I Offer</h3>
+                        <ul class="services-list">
+                            <li>Personalized diet plans</li>
+                            <li>Custom workout programs</li>
+                            <li>Lifestyle and wellness coaching</li>
+                            <li>Motivation and support</li>
+                        </ul>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-box">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Clients Transformed</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Dedication</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Transformations Section (Before/After) -->
+        <section id="transformations" class="section" aria-label="Client Transformations">
+            <div class="container">
+                <h2 class="section-title">Client Transformations</h2>
+                <p class="section-subtitle">Real results from real clients. Drag to see the transformation!</p>
+                
+                <div class="transformation-grid">
+                    <div class="transformation-card">
+                        <h3>3-Month Body Transformation</h3>
+                        <div class="before-after-container" role="img" aria-label="Before and after comparison showing 3 month transformation">
+                            <div class="before-after-slider">
+                                <div class="before-image" style="background-image: url('https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600');">
+                                    <span class="label">Before</span>
+                                </div>
+                                <div class="after-image" style="background-image: url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600');">
+                                    <span class="label">After</span>
+                                </div>
+                                <div class="slider-handle" tabindex="0" aria-label="Drag to compare before and after" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                                    <div class="slider-button">
+                                        <span>↔</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="transformation-description">Amazing 3-month transformation with dedication and the right program.</p>
+                    </div>
+
+                    <div class="transformation-card">
+                        <h3>Weight Loss Journey</h3>
+                        <div class="before-after-container" role="img" aria-label="Before and after comparison showing weight loss journey">
+                            <div class="before-after-slider">
+                                <div class="before-image" style="background-image: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600');">
+                                    <span class="label">Before</span>
+                                </div>
+                                <div class="after-image" style="background-image: url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600');">
+                                    <span class="label">After</span>
+                                </div>
+                                <div class="slider-handle" tabindex="0" aria-label="Drag to compare before and after" role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                                    <div class="slider-button">
+                                        <span>↔</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="transformation-description">Lost 20kg in 6 months through proper diet and exercise.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section" aria-label="Client Testimonials">
+            <div class="container">
+                <h2 class="section-title">What Clients Say</h2>
+                <p class="section-subtitle">Real stories from people whose lives I've helped transform</p>
+                
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100" alt="Client photo" class="testimonial-avatar" loading="lazy">
+                            <div class="testimonial-info">
+                                <h3>John D.</h3>
+                                <span class="testimonial-tag">Lost 15kg</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>
+                            <p>"Coach Jus completely changed my life. His personalized approach and constant motivation helped me achieve what I thought was impossible. I'm now healthier and more confident than ever!"</p>
+                        </blockquote>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100" alt="Client photo" class="testimonial-avatar" loading="lazy">
+                            <div class="testimonial-info">
+                                <h3>Sarah M.</h3>
+                                <span class="testimonial-tag">Muscle Gain</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>
+                            <p>"The workout programs are incredible! I've gained 8kg of muscle in just 4 months. Coach Jus knows exactly how to push you while keeping it enjoyable."</p>
+                        </blockquote>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="testimonial-header">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Client photo" class="testimonial-avatar" loading="lazy">
+                            <div class="testimonial-info">
+                                <h3>Michael R.</h3>
+                                <span class="testimonial-tag">Lifestyle Change</span>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating" aria-label="5 out of 5 stars">★★★★★</div>
+                        <blockquote>
+                            <p>"It's not just about the workouts - Coach Jus taught me how to live a healthier lifestyle. The diet plans are practical and easy to follow. Best investment I've ever made!"</p>
+                        </blockquote>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog/Posts Section -->
+        <section id="blog" class="section" aria-label="Blog">
+            <div class="container">
+                <h2 class="section-title">Blog & Posts</h2>
+                <p class="section-subtitle">Stay updated with my latest articles, tips, and insights on fitness and lifestyle</p>
+                
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400" alt="Workout" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">December 15, 2024</span>
+                            <h3 class="blog-title">5 Tips for Effective Weight Loss</h3>
+                            <p class="blog-excerpt">Learn the essential strategies that helped my clients lose weight effectively and keep it off...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=400" alt="Nutrition" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">December 10, 2024</span>
+                            <h3 class="blog-title">The Truth About Metabolism</h3>
+                            <p class="blog-excerpt">Understanding how your metabolism works and how to optimize it for better results...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400" alt="Fitness" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">December 5, 2024</span>
+                            <h3 class="blog-title">Building Muscle: A Complete Guide</h3>
+                            <p class="blog-excerpt">Everything you need to know about building muscle mass effectively and safely...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400" alt="Lifestyle" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">November 28, 2024</span>
+                            <h3 class="blog-title">Creating a Sustainable Fitness Routine</h3>
+                            <p class="blog-excerpt">How to create a fitness routine that you can stick to for the long term...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400" alt="Gym" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">November 20, 2024</span>
+                            <h3 class="blog-title">My Fitness Journey: 3 Years of Lifting</h3>
+                            <p class="blog-excerpt">Reflecting on my 3-year fitness journey and the lessons I've learned along the way...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="blog-card">
+                        <div class="blog-image">
+                            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=400" alt="Health" loading="lazy">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">November 15, 2024</span>
+                            <h3 class="blog-title">The Importance of Rest and Recovery</h3>
+                            <p class="blog-excerpt">Why rest days are just as important as workout days for achieving your fitness goals...</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio/Achievements Section -->
+        <section id="portfolio" class="section" aria-label="Portfolio">
+            <div class="container">
+                <h2 class="section-title">Portfolio & Achievements</h2>
+                <p class="section-subtitle">Showcasing my success stories and accomplishments</p>
+                
+                <div class="portfolio-grid">
+                    <div class="portfolio-card">
+                        <div class="portfolio-icon">🏆</div>
+                        <h3 class="portfolio-title">3-Month Body Transformation</h3>
+                        <p class="portfolio-description">Successfully transformed my client's body in just 3 months. Witnessed incredible changes in their physique, confidence, and overall health.</p>
+                        <span class="portfolio-tag">Client Success</span>
+                    </div>
+
+                    <div class="portfolio-card">
+                        <div class="portfolio-icon">💪</div>
+                        <h3 class="portfolio-title">50+ Clients Transformed</h3>
+                        <p class="portfolio-description">Had the privilege of helping over 50 clients achieve their fitness goals and live healthier lives.</p>
+                        <span class="portfolio-tag">Milestone</span>
+                    </div>
+
+                    <div class="portfolio-card">
+                        <div class="portfolio-icon">📚</div>
+                        <h3 class="portfolio-title">Extensive Knowledge</h3>
+                        <p class="portfolio-description">3 years of hands-on experience in weightlifting, combined with in-depth knowledge of nutrition and lifestyle optimization.</p>
+                        <span class="portfolio-tag">Expertise</span>
+                    </div>
+
+                    <div class="portfolio-card">
+                        <div class="portfolio-icon">🌟</div>
+                        <h3 class="portfolio-title">Personal Fitness Journey</h3>
+                        <p class="portfolio-description">Started my own fitness journey 3 years ago, learning and growing through personal experience to better help my clients.</p>
+                        <span class="portfolio-tag">Personal</span>
+                    </div>
+
+                    <div class="portfolio-card">
+                        <div class="portfolio-icon">🎯</div>
+                        <h3 class="portfolio-title">Customized Programs</h3>
+                        <p class="portfolio-description">Developed personalized diet and workout programs tailored to each client's unique needs and goals.</p>
+                        <span class="portfolio-tag">Services</span>
+                    </div>
+
+                    <div class="portfolio-card">
+                        <div class="portfolio-icon">❤️</div>
+                        <h3 class="portfolio-title">Community Impact</h3>
+                        <p class="portfolio-description">Built a community of fitness enthusiasts who support and motivate each other towards their goals.</p>
+                        <span class="portfolio-tag">Community</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Section -->
+        <section id="video" class="section" aria-label="Video Content">
+            <div class="container">
+                <h2 class="section-title">Workout Videos</h2>
+                <p class="section-subtitle">Follow along with my workout routines and fitness tips</p>
+                
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-placeholder" role="img" aria-label="Video thumbnail for HIIT Workout Routine">
+                            <div class="play-button" tabindex="0" aria-label="Play video">
+                                <span>▶</span>
+                            </div>
+                            <span class="video-duration">15:30</span>
+                        </div>
+                        <h3>HIIT Workout Routine</h3>
+                        <p>High-intensity interval training for maximum fat burn</p>
+                    </div>
+                    
+                    <div class="video-card">
+                        <div class="video-placeholder" role="img" aria-label="Video thumbnail for Proper Form Guide">
+                            <div class="play-button" tabindex="0" aria-label="Play video">
+                                <span>▶</span>
+                            </div>
+                            <span class="video-duration">8:45</span>
+                        </div>
+                        <h3>Proper Form Guide</h3>
+                        <p>Learn correct form for common exercises</p>
+                    </div>
+                    
+                    <div class="video-card">
+                        <div class="video-placeholder" role="img" aria-label="Video thumbnail for Nutrition Tips">
+                            <div class="play-button" tabindex="0" aria-label="Play video">
+                                <span>▶</span>
+                            </div>
+                            <span class="video-duration">12:20</span>
+                        </div>
+                        <h3>Nutrition Tips</h3>
+                        <p>What to eat before and after workouts</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section" aria-label="Contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have questions or want to start your fitness journey? Reach out to me!</p>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">📧</span>
+                            <div class="contact-details">
+                                <h3>Email</h3>
+                                <p>marvidajoshua09@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">📱</span>
+                            <div class="contact-details">
+                                <h3>Phone</h3>
+                                <p>+63 923 735 1920</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">📍</span>
+                            <div class="contact-details">
+                                <h3>Location</h3>
+                                <p>Cabuyao City</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <span class="contact-icon" aria-hidden="true">⏰</span>
+                            <div class="contact-details">
+                                <h3>My Availability</h3>
+                                <p>Mon - Sat: 9AM - 7PM</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <h3>Follow Me</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                            <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                            <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                            <a href="#" class="social-link" aria-label="YouTube">📹</a>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" aria-label="Contact form">
+                        <h3>Send a Message</h3>
+                        <div class="form-group">
+                            <label for="name" class="visually-hidden">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your Name" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="visually-hidden">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="Your Email" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="visually-hidden">Your Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="visually-hidden">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="section newsletter-section-container" aria-label="Newsletter">
+        <div class="container">
+            <h2 class="section-title">Subscribe to My Newsletter</h2>
+            <p class="section-subtitle">Get weekly fitness tips, workout routines, and nutrition advice delivered to your inbox.</p>
+            <form class="newsletter-form" aria-label="Newsletter signup">
+                <label for="newsletter-email" class="visually-hidden">Email address</label>
+                <input type="email" id="newsletter-email" name="newsletter-email" placeholder="Enter your email" required aria-required="true">
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; 2026 Gabriel Joshua T. Marvida. All Rights Reserved.</p>
+            <p>Designed with expertise and love for fitness enthusiasts</p>
+        </div>
+    </footer>
+
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">
+        <span>↑</span>
+    </button>
+
+    <script src="script.js"></script>
+    
+    <!-- Google Analytics placeholder -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+</body>
+</html>
